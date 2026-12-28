@@ -14,9 +14,9 @@ I build web apps, dashboards and AI-powered tools — and I love connecting soft
 - 🤖 **[peso-assignment-ai](https://github.com/peso56875-rgb/peso-assignment-ai)** — AI-powered assignment helper
 - ⚡ **[APEX](https://github.com/peso56875-rgb/APEX)** — web application
 - 🕌 **[Peso Prayer](https://github.com/Peso-9900/peso-prayer)** — prayer times app
-- 🏭 **[Sallam PLC](https://github.com/Peso-9900/sallam-plc)** — PLC / industrial automation
-- 🔌 **[Modbus RTU](https://github.com/Peso-9900/modbus-rtu)** — Modbus RTU communication
-- 🩻 **[Radiological Anatomy Exam](https://github.com/peso56875-rgb/csa-final)** — cross-sectional anatomy final exam
+- 🏭 **[Sallam PLC](https://github.com/Peso-9900/sallam)** — PLC / industrial automation
+- 🔌 **[Modbus RTU](https://github.com/Peso-9900/modbus-rtu-lab)** — Modbus RTU communication lab
+- 🩻 **[Radiological Anatomy Exam](https://peso-9900.github.io/taqa-exam/)** — cross-sectional anatomy final exam
 
 ## 🛠️ Skills
 
